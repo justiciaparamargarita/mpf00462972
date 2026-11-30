@@ -5,9 +5,14 @@ tipo: "informe"
 original_filename: "Intervencion CIJ 63358 (kosciuk).pdf"
 fecha_creacion_pdf: "2020-07-03T15:56:34-03"
 sha256: "2c672833628ad87a4f9bae0181eee4fcddadc07cabe3cbf438efd071741ae8ac"
+firma_digital: "no"
 ---
 
+[logo: MINISTERIO PÚBLICO FISCAL - CUERPO DE INVESTIGACIONES JUDICIALES - Ciudad Autónoma de Buenos Aires] [vh]
+
 INFORME AUXILIAR
+
+[logo: CIJ | POLICÍA JUDICIAL] [vh]
 
 DEPARTAMENTO TÉCNICO CIENTÍFICO
 DATOS DE LA INTERVENCIÓN
@@ -230,3 +235,7 @@ Este trastorno de personalidad condiciona su forma de relacionarse con el mundo 
 (ver consideraciones)
 
 Sin otro particular, saludo a Ud. muy atentamente.
+
+[firma] [sello: PAULA EIVEN - Lic. en Psicología - CUERPO DE INVESTIGACIONES JUDICIALES - MINISTERIO PÚBLICO FISCAL] [vh]
+
+[firma] [sello: PAULA EIVEN - Lic. en Psicología - CUERPO DE INVESTIGACIONES JUDICIALES - MINISTERIO PÚBLICO FISCAL] [vh]

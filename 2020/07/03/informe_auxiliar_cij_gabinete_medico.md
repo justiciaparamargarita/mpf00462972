@@ -7,9 +7,14 @@ duplicados_eliminados:
   - "Informe auxiiar Cij 63177 (1).pdf"
 fecha_creacion_pdf: "2020-07-03T09:43:49-05"
 sha256: "4635df4f08bdca9bbefb6a4123e7c80f0860eba52d9bd5618492fab0d99e2f1e"
+firma_digital: "no"
 ---
 
+[logo: MINISTERIO PÚBLICO FISCAL - CUERPO DE INVESTIGACIONES JUDICIALES - Ciudad Autónoma de Buenos Aires] [vh]
+
 INFORME AUXILIAR
+
+[logo: CIJ | POLICÍA JUDICIAL] [vh]
 
 DEPARTAMENTO TÉCNICO CIENTÍFICO
 DATOS DE LA INTERVENCIÓN
@@ -198,3 +203,7 @@ Este trastorno de personalidad condiciona su forma de relacionarse con el mundo 
 (ver consideraciones)
 
 Sin otro particular, saludo a Ud. muy atentamente.
+
+[firma] [sello: PILAR ESCRICH - MÉDICA PSIQUIATRA - Cuerpo de Investigaciones Judiciales - Ministerio Público Fiscal] [vh]
+
+[firma] [sello: PILAR ESCRICH - MÉDICA PSIQUIATRA - Cuerpo de Investigaciones Judiciales - Ministerio Público Fiscal] [vh]
