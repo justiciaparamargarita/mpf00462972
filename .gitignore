@@ -25,10 +25,11 @@ den00641871/2020/03/25/llamada_911_202158_suceso_30493637.wav
 den00641871/2020/03/25/llamada_911_204554_suceso_30493810.md
 den00641871/2020/03/25/llamada_911_204554_suceso_30493810.wav
 
-# historia_clinica/2022: escaneo KIWI 12/04/2022 (mail e1176). Se publican las páginas y SHA256SUMS; las transcripciones son las de historia_clinica/transcripciones.
+# historia_clinica/2022: escaneo KIWI 12/04/2022 (mail e1176). Se publican las páginas, SHA256SUMS y un .md por PDF con sus metadatos (29/11/2026: sin el PDF, la base no tenía escáner, páginas ni firma); las transcripciones son las de historia_clinica/transcripciones.
 /historia_clinica/2022/*
 !/historia_clinica/2022/paginas/
 !/historia_clinica/2022/SHA256SUMS
+!/historia_clinica/2022/*.e1176.md
 
 # mails rescatados que no aportan (revisados uno por uno el 25/11/2026)
 /2020/09/28/consulta-publicacion-de-archivos-causa.e2146.md
@@ -98,28 +99,8 @@ den00641871/2020/03/25/llamada_911_204554_suceso_30493810.wav
 /2021/11/29/whatsapp-image-2021-11-23-at-16-47-44.e2627.jpeg
 # Oculta: DNI, email, teléfono
 /den00641871/2020/07/02/policia_diligencia_judicial_217_20.pdf
-# sin .md
-/historia_clinica/2022/01-fiscalia-20220412-12292118.e1176.pdf
-# sin .md
-/historia_clinica/2022/02-fiscalia-20220412-12320515.e1176.pdf
-# sin .md
-/historia_clinica/2022/03-fiscalia-20220412-12374262.e1176.pdf
-# sin .md
-/historia_clinica/2022/04-fiscalia-20220412-12415514.e1176.pdf
-# sin .md
+# Oculta: DNI, fecha de nacimiento
 /historia_clinica/2022/05-fiscalia-20220412-12462384.e1176.pdf
-# sin .md
-/historia_clinica/2022/06-fiscalia-20220412-12544818.e1176.pdf
-# sin .md
-/historia_clinica/2022/07-fiscalia-20220412-12565936.e1176.pdf
-# sin .md
-/historia_clinica/2022/08-fiscalia-20220412-12595793.e1176.pdf
-# sin .md
-/historia_clinica/2022/09-fiscalia-20220412-13054089.e1176.pdf
-# sin .md
-/historia_clinica/2022/10-fiscalia-20220412-13073923.e1176.pdf
-# sin .md
-/historia_clinica/2022/11-fiscalia-20220412-13144495.e1176.pdf
 # sin .md
 /historia_clinica/2022/paginas/001r.01-002.webp
 # sin .md
