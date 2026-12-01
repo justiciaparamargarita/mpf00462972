@@ -4,6 +4,7 @@ expediente: "MPF00462972"
 original_filename: "NO-2020-13866937-GCABA-HGAPP (1).pdf"
 fecha_creacion_pdf: "2020-06-10T12:16:08Z"
 sha256: "f8a80d0c48d8e0de664f448c79d03326a21ebe3d7d3ac02527318222f9f98cfd"
+firma_digital: "no"
 ---
 
 GOBIERNO DE LA CIUDAD DE BUENOS AIRES

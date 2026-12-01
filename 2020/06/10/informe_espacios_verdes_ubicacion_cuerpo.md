@@ -4,6 +4,7 @@ expediente: "MPF00462972"
 original_filename: "IF-2020-15091431-GCABA-DGEVYC (1).pdf"
 fecha_creacion_pdf: "2020-06-10T12:17:37Z"
 sha256: "422987a520e3fa6d3e8384129d114a4438ae4d78971124a0a90087165f2c8925"
+firma_digital: "no"
 ---
 
 G O B I E R N O DE LA C I U D A D DE B U E N O S A I R E S

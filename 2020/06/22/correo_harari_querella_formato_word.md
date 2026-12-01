@@ -4,6 +4,7 @@ expediente: "MPF00462972"
 original_filename: "querella piñero.pdf"
 fecha_creacion_pdf: "2020-06-23T15:10:04Z"
 sha256: "2b08c9ea6604b6d97d244500b12bba71eb40f9d27d88beeb555c123c8b1ef3fb"
+firma_digital: "no"
 ---
 
 23/6/2020

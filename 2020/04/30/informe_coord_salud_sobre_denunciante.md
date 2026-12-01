@@ -5,6 +5,7 @@ expediente: "MPF00462972"
 original_filename: "986585 R informe Nicolas Kosciuk.pdf"
 fecha_creacion_pdf: "2020-07-28T15:34:31-03"
 sha256: "e190e1d9d6a868aaff27ce43de0d7d3ef054fb2cc3e9b95d2b55cc443bd22732"
+firma_digital: "no"
 ---
 
 Informe

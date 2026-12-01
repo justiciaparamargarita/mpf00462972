@@ -4,6 +4,7 @@ expediente: "MPF00462972"
 original_filename: "correo y respuesta denunciante kosciuk.pdf"
 fecha_creacion_pdf: "2020-07-31T13:58:07Z"
 sha256: "b6aba5dae9e8fa1c41e17061d60cba0cb4cd97cc81e1890c2ce8169e60141f35"
+firma_digital: "no"
 ---
 
 31/7/2020

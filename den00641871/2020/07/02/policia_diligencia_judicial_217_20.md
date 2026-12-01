@@ -5,6 +5,7 @@ original_filename: "MPF462697 HOSP DEAGUDO PIÑEIRO.pdf"
 fecha_creacion_pdf: "2020-07-02T11:09:56-03"
 texto: "transcripcion manual"
 sha256: "5ff70ce27ced9e4bbb0f3d5965c7730d01a6b2041301cffec6f946f43601b276"
+firma_digital: "no"
 ---
 
 ## Página 1

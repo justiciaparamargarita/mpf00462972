@@ -4,6 +4,7 @@ expediente: "MPF00462972"
 original_filename: "Correo - RBranca@fiscalias.gob.ar 4 (1).pdf"
 fecha_creacion_pdf: "2020-06-11T12:06:42Z"
 sha256: "e07a079deacbdb9da42bd6743a9bb8409c548666e2bc5ab1ede878bab19db052"
+firma_digital: "no"
 ---
 
 Re: Denuncia MPF 462972

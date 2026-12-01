@@ -5,6 +5,7 @@ expediente: "MPF00462972"
 original_filename: "MPF00462972_Intervención_de_Juzgado_Diligencia_con_firma_de_Juez_1592516010 (1).pdf"
 fecha_creacion_pdf: "2020-06-18T18:33:30-03"
 sha256: "2345a03c16471dbc2606cf6c8a0533db3f71d462dc504d1af10a920190636ab6"
+firma_digital: "JUAN ERNESTO ROZAS Jun 18 2020 18:33:32; firma: Signature is Valid.; certificado: Certificate has Expired"
 ---
 
 MPF CABA

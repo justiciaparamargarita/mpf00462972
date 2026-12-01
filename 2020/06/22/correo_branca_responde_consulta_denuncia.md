@@ -4,6 +4,7 @@ expediente: "MPF00462972"
 original_filename: "kosciuk correo consulta UBA.pdf"
 fecha_creacion_pdf: "2020-06-22T17:57:20Z"
 sha256: "dadad2a82b27522b6dd2cfbbf55d121978ac3b7f92648289d205e01646b39698"
+firma_digital: "no"
 ---
 
 22/6/2020

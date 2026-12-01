@@ -4,6 +4,7 @@ expediente: "MPF00462972"
 original_filename: "mail harari.pdf"
 fecha_creacion_pdf: "2020-07-15T14:12:55Z"
 sha256: "08cab9a6a915e3951f82e8c354f191b32f4bc5f30916b9772de2feb5ae0cc1bb"
+firma_digital: "no"
 ---
 
 15/7/2020

@@ -4,6 +4,7 @@ expediente: "MPF00462972"
 original_filename: "IF-2020-15059541-GCABA-DGEVYC (1).pdf"
 fecha_creacion_pdf: "2020-06-10T12:17:17Z"
 sha256: "07722467b00e7cdb2058d8bde5381cdd42e6cac16fd66f7c79fc6d79f2e0c2f2"
+firma_digital: "no"
 ---
 
 IF-2020-15059541-GCABA-DGEVYC

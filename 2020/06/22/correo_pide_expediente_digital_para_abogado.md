@@ -4,6 +4,7 @@ expediente: "MPF00462972"
 original_filename: "Fiscalía PCyF Nro. 20 - Notifica resolución de Juzgado relativa a petición de querella.pdf"
 fecha_creacion_pdf: "2020-06-23T15:14:55Z"
 sha256: "bed5a3244524ba753af518a622570dedffbb16616ae9f1b2e5751639fa05b9a1"
+firma_digital: "no"
 ---
 
 23/6/2020

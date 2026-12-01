@@ -4,6 +4,8 @@ expediente: "MPF00462972"
 original_filename: "Documento 49 (1) (1).pdf"
 texto: "transcripcion manual"
 sha256: "edc643822e8b044fc1b130162b406fef50ef43fd863c797a2ca5d3f8a687e745"
+firma_digital: "no"
+fecha_creacion_pdf: "no"
 ---
 
 SE CONSTITUYEN EN QUERELLANTE

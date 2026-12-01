@@ -4,6 +4,7 @@ expediente: "MPF00462972"
 original_filename: "DictamenDeRevision-23176-1596564906.pdf"
 fecha_creacion_pdf: "2020-08-04T15:15:06-03"
 origen_email: "fuentes/emails/fiscalias.gob.ar/notifica-resolucion-de-fiscalia-de-camar.e0221.eml"
+firma_digital: "SERGIO MARTIN LAPADU Aug 04 2020 15:15:07; firma: Signature is Valid.; certificado: Certificate has Expired"
 ---
 
 MPF CABA

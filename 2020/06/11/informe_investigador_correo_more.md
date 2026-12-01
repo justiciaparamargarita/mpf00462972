@@ -4,6 +4,7 @@ expediente: "MPF00462972"
 original_filename: "MPF00462972_Informe_del_investigador_1591877598.pdf"
 fecha_creacion_pdf: "2020-06-11T09:13:18-03"
 sha256: "6b2b6682a9a00963be4e159901f6203a84096e8c0cac23a20251cf97a27fb437"
+firma_digital: "no"
 ---
 
 MPF CABA

@@ -4,6 +4,7 @@ expediente: "MPF00462972"
 original_filename: "GAP_375825.pdf"
 fecha_creacion_pdf: "2020-06-29T15:01:05Z"
 sha256: "880f48773428af4111c05920d9fee3d86203f18b7851420e00b074ce479d5fa7"
+firma_digital: "no"
 ---
 
 29/6/2020

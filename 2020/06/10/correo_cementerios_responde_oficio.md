@@ -4,6 +4,7 @@ expediente: "MPF00462972"
 original_filename: "S_ Oficio Judicial.- KUCHASKY MARGARITA LEONOR - Caso MPF Nº 462972 e Intervención CIJ Nº 615445__ (3).pdf"
 fecha_creacion_pdf: "2020-06-10T17:01:33Z"
 sha256: "9ca935a8f1ee038ba8fb9bd042b0fd3936862c3395d602f1de165b28ed45e11b"
+firma_digital: "no"
 ---
 
 10/6/2020

@@ -12,6 +12,7 @@ dispositivo: "Samsung Galaxy"
 original_filename: "Reenv_ informe CIJ Entrevista Kosciuk.pdf"
 fecha_creacion_pdf: "2020-07-03T15:07:00Z"
 sha256: "98f6dc9d32b7f6ff87f3258a9cad7fd1d9c79865d5816e9003a7892a14b8deb2"
+firma_digital: "no"
 ---
 
 Informe kosciuk. Ya esta cargado en kiwi

@@ -4,6 +4,7 @@ expediente: "MPF00462972"
 original_filename: "Consulta sobre cuerpo.pdf"
 fecha_creacion_pdf: "2020-06-23T15:14:40Z"
 sha256: "28eb0750103b7155f479ccff3ddf6e777c77d18fecc84b766f3a4a2833d93fb8"
+firma_digital: "no"
 ---
 
 23/6/2020

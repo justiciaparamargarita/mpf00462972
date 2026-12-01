@@ -5,6 +5,7 @@ incorporado_en: "MPF00462972"
 original_filename: "cedula (16) (1).pdf"
 fecha_creacion_pdf: "2020-06-29T18:35:18-03"
 sha256: "08318dfc26f8e03319dee14c6f9f0fc0d1cabfb7b7b9132301c8401a44a89a4a"
+firma_digital: "Carlos Enrique Dobenau Jun 29 2020 18:35:27; firma: Signature is Valid.; certificado: Certificate has Expired"
 ---
 
 PODER JUDICIAL

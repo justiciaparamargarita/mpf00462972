@@ -4,6 +4,8 @@ expediente: "MPF00462972"
 original_filename: "FISCALIA_20220412_13494757.pdf"
 origen_email: "fuentes/emails/fiscalias.gob.ar/2026-10/reitero-pedido-de-copia-de-la-historia-c.e1176.eml"
 sha256: "5190a3c7b6458f885f3c16fce89c3c89392762a1c70e8c4eec7e1a8f7864d55f"
+firma_digital: "no"
+fecha_creacion_pdf: "ModDate:"
 ---
 T° 1028361
 

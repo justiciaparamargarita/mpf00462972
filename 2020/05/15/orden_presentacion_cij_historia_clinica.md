@@ -4,6 +4,7 @@ expediente: "MPF00462972"
 original_filename: "MPF00462972_Proveido_simple_1589557046 (2).pdf"
 fecha_creacion_pdf: "2020-05-15T12:37:26-03"
 sha256: "817286e4f1d85a45ae10aa01080feee298f9f5c9a8914880ec36c3945eeb628b"
+firma_digital: "JUAN ERNESTO ROZAS May 15 2020 12:37:27; firma: Signature is Valid.; certificado: Certificate has Expired"
 ---
 
 MPF CABA

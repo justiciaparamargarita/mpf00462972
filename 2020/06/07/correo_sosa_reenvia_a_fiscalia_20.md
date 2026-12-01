@@ -4,6 +4,7 @@ expediente: "MPF00462972"
 original_filename: "Re_ Denuncia MPF 462972 1 (1).pdf"
 fecha_creacion_pdf: "2020-06-11T12:05:37Z"
 sha256: "3691da963421cf928fb5b8a412cdf64a1a8f08b334a7f0b4577080fda3cd2505"
+firma_digital: "no"
 ---
 
 11/6/2020

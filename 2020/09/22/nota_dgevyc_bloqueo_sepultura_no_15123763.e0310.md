@@ -5,6 +5,7 @@ incluido_en_expediente: "no"
 original_filename: "NO-2020-15123763.pdf"
 fecha_creacion_pdf: "2020-06-11T13:38:39Z"
 origen_email: "fuentes/emails/fiscalias.gob.ar/consultas-referidas-a-dos-causas.e0310.eml"
+firma_digital: "no"
 ---
 
 GOBIERNO DE LA CIUDAD DE BUENOS AIRES

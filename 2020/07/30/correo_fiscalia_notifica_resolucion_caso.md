@@ -4,6 +4,7 @@ expediente: "MPF00462972"
 original_filename: "Fiscalía PCyF Nro. 20 - Notifica resolución s_ caso _HOSPITAL PIÑERO_.pdf"
 fecha_creacion_pdf: "2020-07-30T21:06:14Z"
 sha256: "b6a5cbf1b1a3af81a5f54dda6c6b7d6826ca78229eeb6df7bcb9894fe8e67f45"
+firma_digital: "no"
 ---
 
 30/7/2020

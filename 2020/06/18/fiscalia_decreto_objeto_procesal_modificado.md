@@ -7,6 +7,7 @@ duplicados_eliminados:
   - "MPF00462972_Art._92.-_L_2303._Decreto_de_determ._de_hechos__Fijación_objeto_Procesal_(Múltiples_Personas)_1592505215 (1).pdf"
 fecha_creacion_pdf: "2020-06-18T15:33:35-03"
 sha256: "236344b9033099053a0655358c1e7b516a8e3db65456541f254e9258518b6e55"
+firma_digital: "JUAN ERNESTO ROZAS Jun 18 2020 15:33:37; firma: Signature is Valid.; certificado: Certificate has Expired"
 ---
 
 MPF CABA

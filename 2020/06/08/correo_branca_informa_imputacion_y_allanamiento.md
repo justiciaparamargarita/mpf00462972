@@ -4,6 +4,7 @@ expediente: "MPF00462972"
 original_filename: "Correo - RBranca@fiscalias.gob.ar 3 (1).pdf"
 fecha_creacion_pdf: "2020-06-11T12:06:19Z"
 sha256: "2e99eb56d663ce9f01a7abfa5be8863fde1d843ed954448fd64bc799145a7a4f"
+firma_digital: "no"
 ---
 
 11/6/2020

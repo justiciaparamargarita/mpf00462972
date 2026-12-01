@@ -5,6 +5,7 @@ expediente: "MPF00462972"
 original_filename: "TRANSCRPCION.pdf"
 fecha_creacion_pdf: "2020-06-29T18:06:07-03"
 sha256: "fff2c6c8ac16e850aa6b5ac58bda956b62ee287c66ccbb133a1dd0f03e0aac50"
+firma_digital: "no"
 ---
 
 TRANSCRIPCIÓN A SOLICITUD DE LA UNIDAD FISCAL OESTE,

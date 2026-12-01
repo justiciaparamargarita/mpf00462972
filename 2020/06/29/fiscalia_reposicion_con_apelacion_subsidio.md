@@ -4,6 +4,7 @@ expediente: "MPF00462972"
 original_filename: "MPF00462972__Art._279.-_L_2303._Recurso_de_Apelación_-_Interposición_-_Juicio_1593463974 (1).pdf"
 fecha_creacion_pdf: "2020-06-29T17:52:54-03"
 sha256: "ba7b20eb8fb1972818a998471d973e653471e12973e7886f5105d833a2aba9e7"
+firma_digital: "JUAN ERNESTO ROZAS Jun 29 2020 17:52:56; firma: Signature is Valid.; certificado: Certificate has Expired"
 ---
 
 MPF CABA

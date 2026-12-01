@@ -4,6 +4,7 @@ expediente: "MPF00462972"
 original_filename: "MPF00462972_Certificado_de_causa___otros_1592319150.pdf"
 fecha_creacion_pdf: "2020-06-16T11:52:30-03"
 sha256: "2a13266831e6bf8673ca69daef963c8dcf24fca50712f338df68480f9bce9a90"
+firma_digital: "no"
 ---
 
 MPF CABA

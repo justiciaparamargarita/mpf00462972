@@ -4,6 +4,7 @@ expediente: "MPF00462972"
 original_filename: "informe (1) (1).pdf"
 fecha_creacion_pdf: "2020-06-10T22:48:35-03"
 sha256: "f7631ebf319b3f7b44fda8c3946b2c361e0c1f5f674f6ab64da5645eda834f57"
+firma_digital: "no"
 ---
 
 # Cuerpo de Investigaciones Judiciales

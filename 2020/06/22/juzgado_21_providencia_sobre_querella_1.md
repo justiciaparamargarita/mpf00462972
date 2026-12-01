@@ -4,6 +4,7 @@ expediente: "MPF00462972"
 original_filename: "descarga (1).pdf"
 fecha_creacion_pdf: "2020-06-22T13:47:08-03"
 sha256: "c3f636f5100c6dbc98a3df9c4a8fb530e07f4de36c994ce478376d3db8793427"
+firma_digital: "Cristina Beatriz Lara Jun 22 2020 13:47:51; firma: Signature is Valid.; certificado: Certificate has Expired"
 ---
 
 JUZGADO DE 1RA INSTANCIA EN LO PENAL CONTRAVENCIONAL Y DE FALTAS N°21

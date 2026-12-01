@@ -6,6 +6,7 @@ duplicados_eliminados:
   - "Kuchasky Margarita (2) (1).pdf"
 fecha_creacion_pdf: "2020-04-30T14:52:53-03"
 sha256: "c5fb82d125b32a423990b4af71aad99ea68871b0e57ff3a43ec0fe6ae3b7c71e"
+firma_digital: "Hector Rodriguez Apr 30 2020 14:55:26; firma: Signature is Valid.; certificado: Certificate has Expired | Comunicaciones Oficiales Apr 30 2020 14:55:27; firma: Signature is Valid.; certificado: Certificate has Expired"
 ---
 
 G O B I E R N O DE LA C I U D A D DE B U E N O S A I R E S

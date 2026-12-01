@@ -4,6 +4,7 @@ expediente: "MPF00462972"
 original_filename: "resolucion querella hosp piñero.pdf"
 fecha_creacion_pdf: "2020-06-29T14:41:06-03"
 sha256: "b779fc0a837319dc08c284c339a809c4fabf2b18f3bc50c0d8216728e3d16295"
+firma_digital: "Cristina Beatriz Lara Jun 29 2020 14:41:39; firma: Signature is Valid.; certificado: Certificate has Expired"
 ---
 
 JUZGADO DE 1RA INSTANCIA EN LO PENAL CONTRAVENCIONAL Y DE FALTAS N°21

@@ -5,6 +5,7 @@ impreso: "2020-06-11"
 original_filename: "Correo - RBranca@fiscalias.gob.ar informe Omar (1).pdf"
 fecha_creacion_pdf: "2020-06-11T12:10:39Z"
 sha256: "5db5f3ffb15194612a92e8888116201c1b482a2586c0a759c08133804dca21b5"
+firma_digital: "no"
 ---
 
 

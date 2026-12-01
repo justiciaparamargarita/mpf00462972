@@ -4,6 +4,7 @@ expediente: "MPF00462972"
 original_filename: "correo kosciuk 31 7 20.pdf"
 fecha_creacion_pdf: "2020-07-31T17:07:58Z"
 sha256: "57c9666a5d00978fb5f9324ae16e77fd2a2899a7a788730dc20af001b07909c5"
+firma_digital: "no"
 ---
 
 31/7/2020

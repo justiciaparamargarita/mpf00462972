@@ -5,6 +5,7 @@ expediente: "MPF00462972"
 original_filename: "SUCESO N° 30493810.pdf"
 fecha_creacion_pdf: "2020-06-29T12:50:17-03"
 sha256: "5e4a8b911c602d0f7cab6b66bdc5c131d50f3d7564a33884cde9613bcab1d4d6"
+firma_digital: "no"
 ---
 
 Informe Suceso No 30493810 (No CATE CABA)

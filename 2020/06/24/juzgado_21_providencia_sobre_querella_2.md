@@ -7,6 +7,7 @@ duplicados_eliminados:
   - "rechaza intervención juzgado kosciuk.pdf"
 fecha_creacion_pdf: "2020-06-24T14:47:27-03"
 sha256: "6b2862df47037c3ef16633ed26c313e8eda0fd1a3d836f395d57499cc330c9de"
+firma_digital: "Cristina Beatriz Lara Jun 24 2020 14:47:42; firma: Signature is Valid.; certificado: Certificate has Expired"
 ---
 
 JUZGADO DE 1RA INSTANCIA EN LO PENAL CONTRAVENCIONAL Y DE FALTAS N°21

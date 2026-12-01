@@ -4,6 +4,7 @@ expediente: "MPF00462972"
 original_filename: "Nota GAP-375825.pdf"
 fecha_creacion_pdf: "2020-06-29T15:49:56-03"
 sha256: "178e44fdb74a29f07f927332d45516fbad899905ed9751dfbebdd9fa04838538"
+firma_digital: "no"
 ---
 
 BUENOS AIRES, 29 DE JUNIO DE 2020.-

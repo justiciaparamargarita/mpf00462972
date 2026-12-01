@@ -4,6 +4,7 @@ expediente: "MPF00462972"
 original_filename: "MPF00462972_Art._11.-_L_2303_Legitimación._Oportunidad__Constitución_Querella_-_Interesado_sin_legitimación_1592938029.pdf"
 fecha_creacion_pdf: "2020-06-23T15:47:09-03"
 sha256: "afa8789c638ddf59a19b3de648100d0e4be0702d4933802f2c00405e2193650f"
+firma_digital: "JUAN ERNESTO ROZAS Jun 23 2020 15:47:10; firma: Signature is Valid.; certificado: Certificate has Expired"
 ---
 
 MPF CABA

@@ -4,6 +4,7 @@ expediente: "MPF00462972"
 original_filename: "insert_notificacion18791589411838.pdf"
 fecha_creacion_pdf: "2020-05-13T20:15:02-03"
 sha256: "85ee488a3ef20fab65cfb35b625ae23bb95251e3130a21c293d95ebf413e183a"
+firma_digital: "Gonzalo Gaston Jerez May 13 2020 20:16:56; firma: Signature is Valid.; certificado: Certificate has Expired"
 ---
 
 PODER JUDICIAL

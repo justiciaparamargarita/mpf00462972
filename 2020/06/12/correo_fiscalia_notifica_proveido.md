@@ -4,6 +4,7 @@ expediente: "MPF00462972"
 original_filename: "Re_ SE CONSTITUYE EN QUERELLANTE CAUSA MPF 462972 (1).pdf"
 fecha_creacion_pdf: "2020-06-12T13:48:22Z"
 sha256: "b28f6333c09412b0bf149111fd0e00c3d3409afc588da70d8836ea79f6f81d09"
+firma_digital: "no"
 ---
 
 12/6/2020

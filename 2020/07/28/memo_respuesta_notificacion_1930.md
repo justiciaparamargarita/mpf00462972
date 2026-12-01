@@ -5,6 +5,7 @@ expediente: "MPF00462972"
 original_filename: "986585 CEDS.pdf"
 fecha_creacion_pdf: "2020-07-28T14:34:12-03"
 sha256: "b60fde5e6baabbeb5ed01aeb35c85da28b393e05ab53ffe9507515c201b6a0b3"
+firma_digital: "no"
 ---
 
 Informaci del Memo
