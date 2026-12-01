@@ -4,6 +4,7 @@ expediente: "MPF00462972"
 original_filename: "FW_ Causa Kuchasky (1).pdf"
 fecha_creacion_pdf: "2020-06-16T14:46:10Z"
 sha256: "692330f99736b17372c9a5d3eca3abad5b0a159f2d7ac98959ac3928f37ec9d5"
+firma_digital: "no"
 ---
 
 16/6/2020
@@ -11,16 +12,13 @@ sha256: "692330f99736b17372c9a5d3eca3abad5b0a159f2d7ac98959ac3928f37ec9d5"
 FW: Causa Kuchasky
 
 Juan Ernesto Rozas
-
-
 Hoy, 11:45
-Rodrigo Branca 
+Rodrigo Branca [vh]
 
+Bandeja de entrada [vh]
 
 Kuchasky (1).pdf
 454 KB
-
-
 
 Mostrar todos 1 archivos adjuntos (454 KB)
 

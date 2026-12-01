@@ -5,6 +5,7 @@ expediente: "MPF00462972"
 original_filename: "986585 Rta. UFO (Notificación N° 1930).pdf"
 fecha_creacion_pdf: "2020-07-28T19:31:30-03"
 sha256: "5cf48b5b35ca2e30c276ec7c9a6b6b02b6994448a930522ab0f93bad4626cea0"
+firma_digital: "no"
 ---
 
 Ciudad Autónoma de Buenos Aires, 15 de julio de 2020.
@@ -29,3 +30,9 @@ Sin otro particular, saludo a Ud. atentamente.-
 
 COAL
 MEJ/mef 1930.-
+
+[firma] [sello] [vh]
+
+Alejandro Amor [vh]
+Defensor del Pueblo de la [vh]
+Ciudad Autónoma de Bs. As. [vh]

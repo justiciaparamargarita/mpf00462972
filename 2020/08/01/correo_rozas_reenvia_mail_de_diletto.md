@@ -4,6 +4,7 @@ expediente: "MPF00462972"
 original_filename: "mail kosciuk a perito del cij diletto.pdf"
 fecha_creacion_pdf: "2020-08-02T14:58:43Z"
 sha256: "19d92a4fa315f998adfeb63769740e8a821c09079f8cbdf6c209c510a8b50dd4"
+firma_digital: "no"
 ---
 
 2/8/2020
@@ -15,7 +16,9 @@ Juan Ernesto Rozas
 
 
 Ayer, 21:13
-Rodrigo Branca 
+Rodrigo Branca [vh]
+
+Bandeja de entrada [vh]
 
 Marcado para seguimiento. Completado a las domingo, 02 de agosto de 2020.
 

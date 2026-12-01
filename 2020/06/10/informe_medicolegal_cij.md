@@ -4,6 +4,7 @@ expediente: "MPF00462972"
 original_filename: "Kuchasky (2).pdf"
 fecha_creacion_pdf: "2020-06-06T06:52:56-03"
 sha256: "53374c531facfa4dbb2fb92a3ec53a98a79ccb233b6792b9e22e2a19ee6e6fc6"
+firma_digital: "no"
 ---
 
 MINISTERIO PÚBLICO FISCAL
@@ -404,5 +405,7 @@ el estado de salud en que se encontraba la señora Kuchasky en el domicilio que
 compartían.
 .
 Es todo cuanto puedo informar a Ud.
+
+[firma] [sin sello] [vh]
 
 Dra. Laura Peretti Médica Legista

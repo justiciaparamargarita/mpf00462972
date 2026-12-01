@@ -58,4 +58,8 @@ no 003825 con inscripción “CIJ”.
 Cabe destacar que se adjunta al sistema informático KIWI acta de presentación
 con firma de la Sra. Bañuelo Sandra y Acta de Orden de Presentación labrada en el
 lugar, con firma por los que participamos del procedimiento.
+
 Es todo en cuanto informo. Ciudad de Buenos Aires 03 de junio de 2020.
+
+[firma] [sello] [vh]
+MORE OMAR EDGARDO [vh]
