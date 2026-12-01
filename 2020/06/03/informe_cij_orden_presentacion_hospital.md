@@ -7,6 +7,8 @@ firma_digital: "no"
 sha256: "d967ef2d405cc83286a5221f5d55a2980a87e1017193fd2f33bb6d00463277c3"
 ---
 
+[logo: Ministerio Público Fiscal | Cuerpo de Investigaciones Judiciales | Ciudad Autónoma de Buenos Aires] [sello: circular, «Ministerio Público Fiscal | Cuerpo de Investigaciones Judiciales | Fiscalía General», en el margen izquierdo de la pág. 1] [logo: CIJ Policía Judicial, al pie de la pág. 1]
+
 “Cuerpo de Investigaciones Judiciales"
 
 Tipo de informe:
